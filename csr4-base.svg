@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 2000 1125"
+     width="2000" height="1125">
+  <style>
+    .bg { fill: #ffffff; }
+    .lotnum {
+      font-family: -apple-system, system-ui, sans-serif;
+      font-size: 9px;
+      fill: #444;
+      pointer-events: none;
+      font-weight: 500;
+      paint-order: stroke;
+      stroke: #ffffff;
+      stroke-width: 1.5px;
+      stroke-linejoin: round;
+    }
+    .streetname {
+      font-family: -apple-system, system-ui, sans-serif;
+      font-size: 11px;
+      fill: #2b3b55;
+      pointer-events: none;
+      font-weight: 600;
+      text-anchor: middle;
+      dominant-baseline: central;
+      paint-order: stroke;
+      stroke: #ffffff;
+      stroke-width: 2.5px;
+      stroke-linejoin: round;
+    }
+    .map-title-line1 {
+      font-family: -apple-system, system-ui, sans-serif;
+      font-size: 56px;
+      font-weight: 800;
+      fill: #1c2a40;
+      text-anchor: end;
+      dominant-baseline: central;
+    }
+    .map-title-line2 {
+      font-family: -apple-system, system-ui, sans-serif;
+      font-size: 42px;
+      font-weight: 500;
+      fill: #5a6577;
+      text-anchor: end;
+      dominant-baseline: central;
+      letter-spacing: 2px;
+    }
+  </style>
+  <rect class="bg" x="0" y="0" width="2000" height="1125"/>
+  <g id="roads">
+    <path d="M432.8,512.5 L261.0,512.8" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M261.0,513.1 L326.0,349.8 L368.1,179.2" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M730.0,175.0 L729.1,71.0" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1375.0,244.3 L1356.2,243.2 L1345.6,232.1 L1345.3,213.2 L1359.1,200.2 L1378.4,202.0 L1388.7,214.2 L1387.1,233.9 L1375.0,244.3" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M261.0,512.8 L231.1,512.9 L131.3,488.4 L106.6,476.5" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M554.9,512.5 L553.4,177.0" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M348.4,935.2 L181.7,854.2" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M992.6,944.4 L427.1,946.2 L348.4,935.2" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1117.0,400.6 L732.0,404.4" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M730.0,175.0 L553.4,177.0" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M181.7,854.2 L175.2,824.3 L186.0,769.3 L261.0,513.1" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1719.6,160.6 L1705.6,79.5" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1214.1,943.4 L1140.4,716.4" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1492.0,510.5 L1119.5,511.2" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M733.0,512.1 L732.0,404.4" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1423.1,191.6 L1378.4,202.0" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M368.1,179.2 L380.8,86.6" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1119.5,511.2 L733.0,512.0" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1140.4,716.4 L1126.5,659.2 L1125.7,511.3" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1492.0,510.5 L1489.9,381.5 L1423.1,191.6" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M733.0,512.0 L554.9,512.3" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1690.0,510.1 L1760.0,295.1 L1756.4,249.5 L1719.6,160.6" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M554.9,512.3 L432.8,512.5" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1708.7,582.3 L1692.6,541.2 L1690.0,510.1" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M991.9,1053.6 L992.6,944.4" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1719.6,160.6 L1638.7,188.9 L1423.1,191.6" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M553.4,177.0 L368.1,179.2" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1140.4,716.4 L1074.1,730.5 L413.8,732.6" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M348.4,935.2 L413.8,732.6" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M413.8,732.6 L433.0,660.4 L432.8,512.7" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M732.0,404.4 L730.0,175.0" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1214.1,943.4 L992.6,944.4" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1690.0,510.1 L1492.0,510.5" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1119.5,511.3 L1117.0,400.6" fill="none" stroke="#cdd5e0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="parcels">
+    <path d="M657.0,443.6 L657.1,466.1 L700.0,465.9 L699.9,443.4 L657.0,443.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841490"/>
+    <path d="M656.9,421.1 L657.0,443.6 L699.9,443.4 L699.8,420.9 L656.9,421.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841491"/>
+    <path d="M656.8,398.6 L656.9,421.1 L699.8,420.9 L699.7,398.4 L656.8,398.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841492"/>
+    <path d="M656.7,376.1 L656.8,398.6 L699.7,398.4 L699.6,375.9 L656.7,376.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841493"/>
+    <path d="M656.6,353.6 L656.7,376.1 L699.6,375.9 L699.5,353.4 L656.6,353.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841494"/>
+    <path d="M656.4,321.3 L656.5,343.8 L699.5,343.6 L699.4,321.1 L656.4,321.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841495"/>
+    <path d="M656.3,298.8 L656.4,321.3 L699.4,321.1 L699.3,298.6 L656.3,298.8 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841496"/>
+    <path d="M656.2,276.3 L656.3,298.8 L699.3,298.6 L699.2,276.1 L656.2,276.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841497"/>
+    <path d="M656.1,253.8 L656.2,276.3 L699.2,276.1 L699.1,253.6 L656.1,253.8 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841498"/>
+    <path d="M656.0,231.3 L656.1,253.8 L699.1,253.6 L699.0,231.1 L656.0,231.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841499"/>
+    <path d="M655.9,208.8 L656.0,231.3 L699.0,231.1 L698.9,208.6 L655.9,208.8 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841500"/>
+    <path d="M594.3,209.1 L594.4,231.6 L637.3,231.4 L637.2,208.9 L594.3,209.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841501"/>
+    <path d="M594.4,231.6 L594.5,254.1 L637.4,253.9 L637.3,231.4 L594.4,231.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841502"/>
+    <path d="M594.5,254.1 L594.6,276.6 L637.6,276.4 L637.4,253.9 L594.5,254.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841503"/>
+    <path d="M594.6,276.6 L594.7,299.1 L637.7,298.9 L637.6,276.4 L594.6,276.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841504"/>
+    <path d="M594.7,299.1 L594.8,321.6 L637.8,321.4 L637.7,298.9 L594.7,299.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841505"/>
+    <path d="M594.8,321.6 L594.9,344.0 L637.9,343.8 L637.8,321.4 L594.8,321.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841506"/>
+    <path d="M595.0,353.9 L595.1,376.4 L638.0,376.2 L637.9,353.7 L595.0,353.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841507"/>
+    <path d="M595.1,376.4 L595.2,398.9 L638.1,398.7 L638.0,376.2 L595.1,376.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841508"/>
+    <path d="M595.2,398.9 L595.3,421.4 L638.2,421.2 L638.1,398.7 L595.2,398.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841509"/>
+    <path d="M595.3,421.4 L595.4,443.9 L638.3,443.7 L638.2,421.2 L595.3,421.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841510"/>
+    <path d="M595.4,443.9 L595.5,466.4 L638.4,466.2 L638.3,443.7 L595.4,443.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841511"/>
+    <path d="M479.6,444.4 L479.7,466.9 L522.6,466.7 L522.5,444.2 L479.6,444.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841512"/>
+    <path d="M479.5,421.9 L479.6,444.4 L522.5,444.2 L522.4,421.7 L479.5,421.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841513"/>
+    <path d="M479.4,399.4 L479.5,421.9 L522.4,421.7 L522.3,399.2 L479.4,399.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841514"/>
+    <path d="M479.3,376.9 L479.4,399.4 L522.3,399.2 L522.2,376.7 L479.3,376.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841515"/>
+    <path d="M479.2,354.4 L479.3,376.9 L522.2,376.7 L522.1,354.2 L479.2,354.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841516"/>
+    <path d="M479.0,322.1 L479.1,344.6 L522.1,344.4 L522.0,321.9 L479.0,322.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841517"/>
+    <path d="M478.9,299.6 L479.0,322.1 L522.0,321.9 L521.9,299.4 L478.9,299.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841518"/>
+    <path d="M478.8,277.1 L478.9,299.6 L521.9,299.4 L521.8,276.9 L478.8,277.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841519"/>
+    <path d="M478.7,254.6 L478.8,277.1 L521.8,276.9 L521.7,254.4 L478.7,254.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841520"/>
+    <path d="M478.6,232.1 L478.7,254.6 L521.7,254.4 L521.6,231.9 L478.6,232.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841521"/>
+    <path d="M406.7,206.7 L406.7,206.7 L400.7,228.4 L442.1,239.9 L448.1,218.2 L406.7,206.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841522"/>
+    <path d="M400.7,228.4 L394.8,250.0 L436.1,261.5 L442.1,239.8 L400.7,228.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841523"/>
+    <path d="M394.7,250.0 L388.8,271.7 L430.1,283.2 L436.1,261.5 L394.7,250.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841524"/>
+    <path d="M388.8,271.7 L382.8,293.4 L424.2,304.9 L430.1,283.2 L388.8,271.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841525"/>
+    <path d="M382.8,293.4 L376.8,315.1 L418.2,326.6 L424.2,304.9 L382.8,293.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841526"/>
+    <path d="M375.2,325.9 L367.4,347.0 L407.7,362.0 L415.5,340.9 L375.2,325.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841527"/>
+    <path d="M367.4,347.0 L359.6,368.0 L399.8,383.1 L407.7,362.0 L367.4,347.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841528"/>
+    <path d="M359.6,368.0 L351.8,389.1 L392.0,404.2 L399.8,383.1 L359.6,368.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841529"/>
+    <path d="M351.8,389.1 L344.0,410.2 L384.2,425.2 L392.0,404.2 L351.8,389.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841530"/>
+    <path d="M344.0,410.2 L336.1,431.3 L376.4,446.3 L384.2,425.2 L344.0,410.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841531"/>
+    <path d="M336.1,431.3 L328.3,452.4 L368.6,467.4 L376.4,446.3 L336.1,431.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841532"/>
+    <path d="M221.9,436.3 L214.4,453.5 L258.9,473.0 L266.4,455.9 L221.9,436.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841424"/>
+    <path d="M229.4,419.1 L221.9,436.3 L266.4,455.9 L273.9,438.7 L229.4,419.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841425"/>
+    <path d="M236.9,402.0 L229.4,419.1 L273.9,438.7 L281.4,421.5 L236.9,402.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841426"/>
+    <path d="M244.4,384.8 L236.9,402.0 L281.4,421.5 L288.8,404.4 L244.4,384.8 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841427"/>
+    <path d="M257.0,349.7 L250.8,367.4 L296.5,383.7 L302.8,366.1 L257.0,349.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841428"/>
+    <path d="M263.3,332.1 L257.0,349.7 L302.8,366.0 L309.0,348.4 L263.3,332.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841429"/>
+    <path d="M269.5,314.4 L263.3,332.1 L309.0,348.4 L315.3,330.7 L269.5,314.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841430"/>
+    <path d="M275.8,296.7 L269.5,314.4 L315.3,330.7 L321.5,313.1 L275.8,296.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841431"/>
+    <path d="M283.1,270.4 L278.3,288.5 L325.3,301.0 L330.0,282.9 L283.1,270.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841432"/>
+    <path d="M287.9,252.3 L283.1,270.4 L330.0,282.9 L334.8,264.8 L287.9,252.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841433"/>
+    <path d="M292.7,234.2 L287.9,252.3 L334.8,264.8 L339.6,246.7 L292.7,234.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841434"/>
+    <path d="M297.5,216.0 L292.7,234.2 L339.6,246.7 L344.4,228.5 L297.5,216.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841435"/>
+    <path d="M302.3,197.9 L297.5,216.0 L344.4,228.5 L349.2,210.4 L302.3,197.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841436"/>
+    <path d="M309.4,161.9 L306.2,180.4 L354.1,188.6 L357.2,170.1 L309.4,161.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841437"/>
+    <path d="M312.5,143.4 L309.4,161.9 L357.2,170.1 L360.4,151.6 L312.5,143.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841438"/>
+    <path d="M315.6,125.0 L312.5,143.4 L360.4,151.6 L363.5,133.2 L315.6,125.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841439"/>
+    <path d="M318.8,106.5 L315.6,125.0 L363.5,133.2 L366.6,114.7 L318.8,106.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841440"/>
+    <path d="M321.9,88.0 L318.8,106.5 L366.6,114.7 L369.8,96.2 L321.9,88.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841441"/>
+    <path d="M421.6,91.4 L421.8,134.5 L444.2,134.4 L444.0,91.3 L421.6,91.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841442"/>
+    <path d="M444.0,91.3 L444.2,134.4 L466.6,134.3 L466.4,91.2 L444.0,91.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841443"/>
+    <path d="M466.4,91.2 L466.6,134.3 L489.0,134.2 L488.8,91.1 L466.4,91.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841444"/>
+    <path d="M488.8,91.1 L489.0,134.2 L511.4,134.1 L511.2,91.0 L488.8,91.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841445"/>
+    <path d="M511.2,91.0 L511.4,134.1 L533.8,134.0 L533.6,90.9 L511.2,91.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841446"/>
+    <path d="M533.6,90.9 L533.8,134.0 L556.2,133.9 L556.0,90.8 L533.6,90.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841447"/>
+    <path d="M565.8,90.8 L566.0,133.9 L588.4,133.8 L588.2,90.7 L565.8,90.8 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841448"/>
+    <path d="M588.2,90.7 L588.4,133.8 L610.8,133.7 L610.6,90.6 L588.2,90.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841449"/>
+    <path d="M610.6,90.6 L610.8,133.7 L633.2,133.6 L633.0,90.5 L610.6,90.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841450"/>
+    <path d="M633.0,90.5 L633.2,133.6 L655.6,133.5 L655.4,90.4 L633.0,90.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841451"/>
+    <path d="M655.4,90.4 L655.6,133.5 L678.0,133.4 L677.8,90.3 L655.4,90.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841452"/>
+    <path d="M677.8,90.3 L678.0,133.4 L700.4,133.3 L700.2,90.2 L677.8,90.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841453"/>
+    <path d="M771.5,155.4 L771.6,174.2 L820.1,173.9 L820.0,155.2 L771.5,155.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841454"/>
+    <path d="M771.6,174.2 L771.7,192.9 L820.2,192.7 L820.1,173.9 L771.6,174.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841455"/>
+    <path d="M771.7,192.9 L771.7,211.6 L820.3,211.4 L820.2,192.7 L771.7,192.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841456"/>
+    <path d="M771.7,211.6 L771.8,230.4 L820.4,230.2 L820.3,211.4 L771.7,211.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841457"/>
+    <path d="M771.8,230.4 L771.9,249.1 L820.5,248.9 L820.4,230.2 L771.8,230.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841458"/>
+    <path d="M771.9,249.1 L772.0,267.9 L820.5,267.7 L820.5,248.9 L771.9,249.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841459"/>
+    <path d="M772.3,318.8 L771.7,367.5 L790.4,367.4 L791.0,318.7 L772.3,318.8 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841460"/>
+    <path d="M791.0,318.7 L790.4,367.4 L809.0,367.3 L809.7,318.6 L791.0,318.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841461"/>
+    <path d="M809.7,318.6 L809.0,367.3 L827.7,367.2 L828.4,318.5 L809.7,318.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841462"/>
+    <path d="M828.4,318.5 L827.7,367.2 L846.4,367.1 L847.0,318.4 L828.4,318.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841463"/>
+    <path d="M847.0,318.4 L846.4,367.1 L865.1,367.0 L865.7,318.3 L847.0,318.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841464"/>
+    <path d="M875.5,318.3 L874.9,367.0 L893.5,366.9 L894.2,318.2 L875.5,318.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841465"/>
+    <path d="M894.2,318.2 L893.5,366.9 L912.2,366.8 L912.9,318.1 L894.2,318.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841466"/>
+    <path d="M912.9,318.1 L912.2,366.8 L930.9,366.7 L931.5,318.0 L912.9,318.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841467"/>
+    <path d="M931.5,318.0 L930.9,366.7 L949.6,366.6 L950.2,317.9 L931.5,318.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841468"/>
+    <path d="M950.2,317.9 L949.6,366.6 L968.2,366.5 L968.9,317.8 L950.2,317.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841469"/>
+    <path d="M978.7,317.8 L978.0,366.5 L996.7,366.4 L997.4,317.7 L978.7,317.8 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841470"/>
+    <path d="M997.4,317.7 L996.7,366.4 L1015.4,366.3 L1016.0,317.6 L997.4,317.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841471"/>
+    <path d="M1016.0,317.6 L1015.4,366.3 L1034.1,366.2 L1034.7,317.5 L1016.0,317.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841472"/>
+    <path d="M1034.7,317.5 L1034.1,366.2 L1052.7,366.1 L1053.4,317.4 L1034.7,317.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841473"/>
+    <path d="M1053.4,317.4 L1052.7,366.1 L1071.4,366.1 L1072.1,317.3 L1053.4,317.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841474"/>
+    <path d="M1060.6,414.9 L1060.8,463.7 L1079.5,463.6 L1079.3,414.9 L1060.6,414.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841475"/>
+    <path d="M1041.9,415.0 L1042.2,463.8 L1060.8,463.7 L1060.6,414.9 L1041.9,415.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841476"/>
+    <path d="M1023.3,415.1 L1023.5,463.8 L1042.2,463.8 L1041.9,415.0 L1023.3,415.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841477"/>
+    <path d="M995.3,415.2 L995.5,464.0 L1014.1,463.9 L1013.9,415.1 L995.3,415.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841478"/>
+    <path d="M976.6,415.3 L976.8,464.1 L995.5,464.0 L995.3,415.2 L976.6,415.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841479"/>
+    <path d="M957.9,415.4 L958.1,464.1 L976.8,464.1 L976.6,415.3 L957.9,415.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841480"/>
+    <path d="M939.2,415.5 L939.5,464.2 L958.1,464.1 L957.9,415.4 L939.2,415.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841481"/>
+    <path d="M910.7,415.6 L910.9,464.4 L929.6,464.3 L929.4,415.5 L910.7,415.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841482"/>
+    <path d="M892.1,415.7 L892.3,464.4 L910.9,464.4 L910.7,415.6 L892.1,415.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841483"/>
+    <path d="M873.4,415.8 L873.6,464.5 L892.3,464.4 L892.1,415.7 L873.4,415.8 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841484"/>
+    <path d="M854.7,415.9 L854.9,464.6 L873.6,464.5 L873.4,415.8 L854.7,415.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841485"/>
+    <path d="M836.0,416.0 L836.3,464.7 L854.9,464.6 L854.7,415.9 L836.0,416.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841486"/>
+    <path d="M808.0,416.1 L808.2,464.8 L826.9,464.7 L826.7,416.0 L808.0,416.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841487"/>
+    <path d="M789.4,416.2 L789.6,464.9 L808.2,464.8 L808.0,416.1 L789.4,416.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841488"/>
+    <path d="M770.7,416.3 L770.9,465.0 L789.6,464.9 L789.4,416.2 L770.7,416.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656841489"/>
+    <path d="M1724.3,76.0 L1724.3,76.1 L1724.5,103.1 L1725.1,112.2 L1726.8,121.0 L1729.5,129.4 L1742.5,163.1 L1846.3,142.5 L1853.6,106.9 L1845.6,75.1 L1724.3,76.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750619"/>
+    <path d="M1585.9,77.1 L1586.3,170.8 L1622.7,170.6 L1639.3,169.3 L1655.8,165.7 L1671.8,159.8 L1683.2,154.7 L1684.8,154.1 L1686.4,153.1 L1687.7,151.8 L1688.9,150.2 L1689.9,148.4 L1690.7,146.3 L1691.1,144.2 L1691.3,141.9 L1691.2,139.7 L1690.8,137.5 L1687.8,126.5 L1686.0,115.1 L1685.3,103.5 L1685.1,76.4 L1585.9,77.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750620"/>
+    <path d="M1484.3,77.9 L1484.8,171.6 L1586.3,170.9 L1585.9,77.1 L1484.3,77.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750621"/>
+    <path d="M1383.2,167.8 L1383.2,167.8 L1391.9,170.5 L1396.4,171.9 L1401.0,172.3 L1484.8,171.7 L1484.3,77.9 L1382.8,78.7 L1383.2,167.8 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750622"/>
+    <path d="M1382.8,78.7 L1267.8,79.6 L1311.7,212.1 L1321.1,208.9 L1324.9,199.1 L1329.9,190.1 L1335.8,182.3 L1342.7,175.8 L1350.2,170.9 L1358.2,167.5 L1366.5,165.8 L1374.9,165.9 L1383.2,167.8 L1382.8,78.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750623"/>
+    <path d="M1323.5,247.6 L1323.5,247.6 L1365.1,373.1 L1453.7,343.5 L1431.6,276.7 L1429.0,272.1 L1426.0,268.2 L1422.5,265.0 L1418.6,262.6 L1414.5,261.0 L1410.3,260.3 L1406.0,260.6 L1401.8,261.7 L1397.8,263.7 L1388.9,267.9 L1379.7,270.3 L1370.2,270.8 L1360.8,269.4 L1351.7,266.1 L1343.1,261.1 L1335.2,254.3 L1328.1,246.1 L1323.5,247.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750624"/>
+    <path d="M1365.1,373.1 L1365.1,373.1 L1365.1,373.1 L1365.1,373.1 Z M1365.1,373.1 L1400.5,479.6 L1457.0,479.4 L1459.1,479.5 L1461.3,479.1 L1463.3,478.2 L1465.2,476.9 L1466.9,475.1 L1468.4,473.0 L1469.6,470.6 L1470.4,468.0 L1470.9,465.3 L1470.7,414.0 L1469.9,400.9 L1467.8,388.1 L1464.4,375.8 L1453.7,343.5 L1365.1,373.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750625"/>
+    <path d="M1507.3,385.5 L1509.2,399.5 L1509.9,413.8 L1510.1,465.1 L1510.6,467.9 L1511.5,470.5 L1512.7,472.8 L1514.2,474.9 L1515.9,476.6 L1517.8,477.9 L1519.9,478.8 L1522.0,479.2 L1524.2,479.1 L1598.9,478.8 L1598.4,385.1 L1507.3,385.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750626"/>
+    <path d="M1598.4,385.1 L1610.0,385.0 L1609.6,300.0 L1554.5,300.5 L1481.0,301.0 L1501.6,363.3 L1504.8,374.2 L1507.3,385.5 L1598.4,385.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750627"/>
+    <path d="M1554.5,300.5 L1553.8,210.5 L1470.5,211.1 L1468.6,210.9 L1466.7,211.1 L1464.8,211.7 L1463.1,212.6 L1461.4,214.0 L1460.0,215.7 L1458.8,217.6 L1457.9,219.8 L1457.3,222.2 L1457.0,224.7 L1457.0,227.2 L1457.3,229.6 L1481.0,301.0 L1554.5,300.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750628"/>
+    <path d="M1553.8,210.5 L1553.8,210.5 L1554.5,300.5 L1609.6,300.0 L1650.7,299.7 L1640.2,208.9 L1623.0,209.9 L1553.8,210.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750629"/>
+    <path d="M1640.2,208.9 L1640.2,208.9 L1650.7,299.7 L1739.3,299.0 L1740.3,285.3 L1739.8,271.5 L1737.8,258.0 L1734.4,245.0 L1729.6,232.7 L1718.2,207.1 L1714.8,199.3 L1713.1,196.7 L1711.1,194.5 L1708.8,192.7 L1706.4,191.5 L1703.9,190.8 L1701.3,190.6 L1698.7,191.0 L1696.2,192.0 L1687.8,195.8 L1672.3,201.8 L1656.4,206.2 L1640.2,208.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750630"/>
+    <path d="M1609.6,300.0 L1610.0,385.0 L1715.4,384.5 L1735.2,318.1 L1737.6,308.7 L1739.3,299.0 L1650.7,299.7 L1609.6,300.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750631"/>
+    <path d="M1598.4,385.1 L1598.4,385.1 L1598.9,478.8 L1677.0,478.4 L1679.3,478.4 L1681.6,477.8 L1683.8,476.7 L1685.8,475.2 L1687.6,473.3 L1689.1,471.0 L1690.4,468.4 L1715.4,384.5 L1610.0,385.0 L1598.4,385.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750632"/>
+    <path d="M1758.9,375.7 L1758.9,375.7 L1735.4,454.7 L1733.8,460.9 L1732.9,467.3 L1732.6,473.9 L1732.6,480.5 L1816.4,480.1 L1857.5,457.9 L1880.7,433.2 L1888.6,414.7 L1758.9,375.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750615"/>
+    <path d="M1778.1,304.2 L1775.9,317.0 L1772.7,329.4 L1758.9,375.7 L1888.6,414.7 L1892.0,406.9 L1889.7,355.7 L1882.2,318.0 L1778.1,304.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750616"/>
+    <path d="M1772.6,236.0 L1776.7,252.5 L1779.0,269.6 L1779.5,286.9 L1778.1,304.2 L1882.2,318.0 L1875.4,283.5 L1857.9,219.1 L1772.6,236.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750617"/>
+    <path d="M1857.9,219.1 L1842.4,161.8 L1846.3,142.5 L1742.5,163.1 L1745.1,169.8 L1753.9,190.9 L1765.4,216.6 L1769.3,226.1 L1772.6,236.1 L1857.9,219.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="656750618"/>
+    <path d="M1050.9,533.7 L1051.3,622.1 L1105.4,621.8 L1105.0,533.5 L1050.9,533.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120707"/>
+    <path d="M1051.3,622.1 L1051.3,622.1 L1051.7,710.4 L1080.2,710.3 L1090.3,709.8 L1100.4,708.5 L1102.2,708.3 L1104.0,707.8 L1105.7,706.9 L1107.3,705.6 L1108.6,704.1 L1109.8,702.2 L1110.7,700.2 L1111.3,697.9 L1111.7,695.6 L1111.7,693.2 L1111.5,690.8 L1108.2,676.9 L1106.2,662.6 L1105.5,648.1 L1105.4,621.8 L1051.3,622.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120708"/>
+    <path d="M997.2,622.3 L997.6,710.6 L1051.7,710.4 L1051.3,622.1 L997.2,622.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120709"/>
+    <path d="M933.9,622.6 L934.3,710.9 L986.4,710.7 L986.0,622.4 L933.9,622.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120710"/>
+    <path d="M882.0,622.8 L882.4,711.2 L934.3,710.9 L933.9,622.6 L882.0,622.8 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120711"/>
+    <path d="M827.9,623.1 L828.3,711.4 L882.4,711.2 L882.0,622.8 L827.9,623.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120712"/>
+    <path d="M773.7,623.3 L774.1,711.7 L828.3,711.4 L827.9,623.1 L773.7,623.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120713"/>
+    <path d="M719.6,623.6 L720.0,711.9 L774.1,711.7 L773.7,623.3 L719.6,623.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120714"/>
+    <path d="M717.7,751.3 L718.1,838.4 L767.5,838.2 L768.5,838.2 L768.1,751.0 L717.7,751.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120715"/>
+    <path d="M768.1,751.1 L768.5,838.2 L818.9,837.9 L818.5,750.8 L768.1,751.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120716"/>
+    <path d="M818.5,750.8 L818.9,837.9 L831.2,837.9 L869.3,837.7 L868.9,750.6 L818.5,750.8 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120717"/>
+    <path d="M868.9,750.6 L869.3,837.7 L894.9,837.6 L919.7,837.5 L919.3,750.4 L868.9,750.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120718"/>
+    <path d="M919.3,750.4 L919.7,837.5 L958.6,837.3 L970.1,837.3 L969.7,750.1 L919.3,750.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120719"/>
+    <path d="M969.7,750.1 L970.1,837.3 L1022.3,837.0 L1021.9,749.9 L969.7,750.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120720"/>
+    <path d="M1033.1,749.9 L1033.5,837.0 L1085.9,836.7 L1085.5,749.5 L1080.4,749.6 L1033.1,749.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120721"/>
+    <path d="M1101.7,836.7 L1101.7,836.7 L1102.1,923.8 L1169.1,923.5 L1171.0,923.7 L1172.9,923.5 L1174.7,923.0 L1176.5,922.0 L1178.1,920.6 L1179.5,919.0 L1180.7,917.0 L1181.6,914.8 L1182.3,912.4 L1182.6,910.0 L1182.6,907.4 L1182.3,905.0 L1159.6,836.4 L1101.7,836.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120723"/>
+    <path d="M1033.5,837.0 L1033.9,924.1 L1102.1,923.8 L1101.7,836.7 L1085.9,836.7 L1033.5,837.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120724"/>
+    <path d="M1101.7,836.7 L1159.6,836.4 L1132.5,754.7 L1131.1,752.1 L1129.4,749.8 L1127.5,747.9 L1125.4,746.5 L1123.1,745.5 L1120.8,745.0 L1118.4,744.9 L1116.0,745.4 L1100.8,748.2 L1085.5,749.5 L1085.9,836.7 L1101.7,836.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120722"/>
+    <path d="M958.6,837.3 L959.0,924.4 L1022.7,924.1 L1022.3,837.0 L970.1,837.3 L958.6,837.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120725"/>
+    <path d="M894.9,837.6 L895.3,924.7 L959.0,924.4 L958.6,837.3 L919.7,837.5 L894.9,837.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120726"/>
+    <path d="M831.2,837.9 L831.6,925.0 L895.3,924.7 L894.9,837.6 L869.3,837.7 L831.2,837.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120727"/>
+    <path d="M767.5,838.2 L767.8,925.3 L831.6,925.0 L831.2,837.9 L818.9,837.9 L768.5,838.2 L767.5,838.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120728"/>
+    <path d="M703.7,838.5 L704.1,925.6 L767.8,925.3 L767.5,838.2 L718.1,838.4 L703.7,838.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120729"/>
+    <path d="M695.3,965.0 L695.7,1052.2 L758.3,1051.8 L757.9,964.7 L695.3,965.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120730"/>
+    <path d="M757.9,964.7 L757.9,964.7 L758.3,1051.8 L820.8,1051.5 L820.5,964.4 L757.9,964.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120731"/>
+    <path d="M820.5,964.4 L820.8,1051.5 L883.4,1051.2 L883.0,964.1 L820.5,964.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120732"/>
+    <path d="M883.0,964.1 L883.0,964.1 L883.4,1051.2 L974.9,1050.7 L974.6,977.8 L974.1,975.0 L973.2,972.4 L972.0,970.0 L970.6,968.0 L968.8,966.2 L966.9,964.9 L964.8,964.1 L962.7,963.7 L960.5,963.8 L883.0,964.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120733"/>
+    <path d="M1010.1,977.6 L1010.1,977.6 L1010.4,1050.5 L1103.8,1050.0 L1103.4,963.1 L1024.0,963.5 L1021.9,963.4 L1019.7,963.8 L1017.7,964.7 L1015.8,966.0 L1014.1,967.8 L1012.6,969.8 L1011.4,972.2 L1010.6,974.8 L1010.1,977.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120734"/>
+    <path d="M1103.4,963.1 L1103.4,963.1 L1103.7,1050.0 L1192.7,1049.5 L1192.4,980.4 L1183.2,978.5 L1174.4,974.6 L1166.2,968.8 L1162.6,966.2 L1158.7,964.3 L1154.7,963.2 L1150.6,962.9 L1103.4,963.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120735"/>
+    <path d="M1243.4,927.2 L1243.4,927.2 L1242.8,936.1 L1241.2,944.8 L1238.5,952.9 L1234.8,960.4 L1230.2,967.0 L1224.9,972.6 L1219.0,976.9 L1212.6,979.9 L1205.9,981.5 L1199.1,981.7 L1192.4,980.4 L1192.7,1049.5 L1367.7,1048.6 L1327.3,926.9 L1243.4,927.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120736"/>
+    <path d="M1208.3,858.7 L1208.3,858.7 L1208.3,858.7 L1208.3,858.7 Z M1208.3,858.7 L1216.9,884.8 L1219.5,887.0 L1221.7,889.6 L1223.6,892.7 L1225.1,896.2 L1230.3,900.5 L1234.9,906.0 L1238.7,912.4 L1241.5,919.5 L1243.4,927.2 L1327.3,926.9 L1295.1,829.7 L1208.3,858.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120737"/>
+    <path d="M1185.1,788.9 L1185.1,788.9 L1208.3,858.7 L1295.1,829.7 L1272.0,759.9 L1185.1,788.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120738"/>
+    <path d="M1162.0,719.1 L1185.1,788.9 L1272.0,759.9 L1248.8,690.1 L1162.0,719.1 Z M1162.0,719.1 L1162.0,719.1 L1162.0,719.1 L1162.0,719.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120739"/>
+    <path d="M1144.7,647.4 L1144.7,647.9 L1145.5,660.8 L1147.5,673.4 L1150.9,685.6 L1162.0,719.1 L1248.8,690.1 L1225.7,620.4 L1144.7,647.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120740"/>
+    <path d="M1144.2,533.3 L1144.2,533.3 L1144.7,647.4 L1225.7,620.4 L1196.8,533.1 L1144.2,533.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120741"/>
+    <path d="M719.2,535.2 L719.6,623.6 L773.7,623.3 L773.3,535.0 L719.2,535.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120701"/>
+    <path d="M773.3,535.0 L773.7,623.3 L827.9,623.1 L827.5,534.7 L773.3,535.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120702"/>
+    <path d="M827.5,534.7 L827.9,623.1 L882.0,622.8 L881.6,534.5 L827.5,534.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120703"/>
+    <path d="M881.6,534.5 L882.0,622.8 L933.9,622.6 L933.5,534.2 L881.6,534.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120704"/>
+    <path d="M933.5,534.2 L933.9,622.6 L986.0,622.4 L985.6,534.0 L933.5,534.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120705"/>
+    <path d="M996.8,534.0 L997.2,622.3 L1051.3,622.1 L1050.9,533.7 L996.8,534.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657120706"/>
+    <path d="M424.5,762.2 L424.5,762.2 L400.5,839.8 L458.4,839.6 L472.4,839.5 L472.0,752.4 L447.9,752.5 L438.6,752.3 L436.2,752.2 L433.8,752.7 L431.5,753.7 L429.4,755.2 L427.5,757.1 L425.8,759.5 L424.5,762.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200761"/>
+    <path d="M472.0,752.4 L472.4,839.5 L516.4,839.3 L516.0,752.2 L472.0,752.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200762"/>
+    <path d="M516.0,752.2 L516.4,839.3 L522.1,839.3 L566.8,839.1 L566.4,752.0 L516.0,752.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200763"/>
+    <path d="M566.4,752.0 L566.8,839.1 L585.9,839.0 L617.2,838.8 L616.8,751.7 L566.4,752.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200764"/>
+    <path d="M616.8,751.7 L617.2,838.8 L640.0,838.7 L667.6,838.6 L667.3,751.5 L616.8,751.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200765"/>
+    <path d="M667.3,751.5 L667.6,838.6 L703.7,838.5 L718.1,838.4 L717.7,751.3 L667.3,751.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200766"/>
+    <path d="M665.4,623.8 L665.8,712.1 L717.5,711.9 L720.0,711.9 L719.6,623.6 L665.4,623.8 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200767"/>
+    <path d="M611.3,624.1 L611.7,712.4 L665.8,712.1 L665.4,623.8 L611.3,624.1 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200768"/>
+    <path d="M557.1,624.3 L557.5,712.6 L611.7,712.4 L611.3,624.1 L557.1,624.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200769"/>
+    <path d="M504.9,624.5 L505.3,712.9 L557.5,712.6 L557.1,624.3 L504.9,624.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200770"/>
+    <path d="M453.6,624.8 L453.7,654.2 L453.3,663.1 L452.0,671.7 L449.9,680.1 L445.3,694.9 L445.0,697.3 L445.1,699.8 L445.5,702.3 L446.1,704.6 L447.1,706.8 L448.3,708.7 L449.7,710.4 L451.3,711.7 L453.1,712.6 L455.0,713.2 L456.9,713.3 L458.7,713.1 L505.3,712.9 L504.9,624.5 L453.6,624.8 Z M453.6,624.8 L453.6,624.8 L453.6,624.8 L453.6,624.8 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200771"/>
+    <path d="M665.0,535.5 L665.4,623.8 L719.6,623.6 L719.2,535.2 L665.0,535.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200772"/>
+    <path d="M610.9,535.7 L611.3,624.1 L665.4,623.8 L665.0,535.5 L610.9,535.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200773"/>
+    <path d="M556.7,536.0 L557.1,624.3 L611.3,624.1 L610.9,535.7 L556.7,536.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200774"/>
+    <path d="M504.5,536.2 L504.9,624.5 L557.1,624.3 L556.7,536.0 L504.5,536.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200775"/>
+    <path d="M453.2,536.4 L453.6,624.8 L504.9,624.5 L504.5,536.2 L453.2,536.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200776"/>
+    <path d="M344.8,536.9 L344.8,536.9 L345.1,601.6 L339.1,620.9 L414.4,633.9 L414.0,536.6 L344.8,536.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200777"/>
+    <path d="M339.1,620.9 L327.2,659.5 L326.4,662.0 L406.7,687.0 L412.4,668.5 L413.6,663.9 L414.3,659.2 L414.5,654.4 L414.4,633.9 L339.1,620.9 Z M339.1,620.9 L339.1,620.9 L339.1,620.9 L339.1,620.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200778"/>
+    <path d="M326.4,662.0 L314.5,700.7 L313.7,703.3 L394.0,728.2 L406.7,687.0 L326.4,662.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200779"/>
+    <path d="M313.7,703.3 L302.3,740.1 L301.0,744.4 L381.2,769.5 L394.0,728.2 L313.7,703.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200780"/>
+    <path d="M301.0,744.4 L290.2,779.4 L288.2,785.7 L368.5,810.6 L381.2,769.5 L301.0,744.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200781"/>
+    <path d="M288.2,785.7 L288.2,785.7 L277.4,820.7 L275.5,826.9 L355.8,851.8 L368.5,810.6 L288.2,785.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200782"/>
+    <path d="M275.5,826.9 L260.7,874.8 L323.4,903.3 L325.8,904.3 L328.2,904.7 L330.6,904.7 L333.0,904.1 L335.4,903.1 L337.5,901.6 L339.5,899.6 L341.2,897.3 L342.6,894.7 L355.8,851.8 L275.5,826.9 Z M275.5,826.9 L275.5,826.9 L275.5,826.9 L275.5,826.9 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200783"/>
+    <path d="M200.7,796.7 L200.7,796.7 L194.7,833.7 L194.6,835.9 L194.9,838.1 L195.4,840.2 L196.1,842.1 L197.1,843.9 L198.3,845.5 L199.6,846.8 L201.1,847.8 L202.8,848.5 L260.7,874.8 L275.5,826.9 L277.4,820.7 L200.7,796.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200784"/>
+    <path d="M209.5,754.4 L209.5,754.4 L200.7,796.7 L277.4,820.7 L288.2,785.7 L290.2,779.4 L209.5,754.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200785"/>
+    <path d="M219.7,714.4 L209.4,754.4 L290.1,779.4 L300.9,744.4 L302.2,740.1 L219.7,714.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200786"/>
+    <path d="M231.7,675.0 L219.7,714.4 L302.3,740.1 L313.7,703.3 L314.5,700.7 L231.7,675.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200787"/>
+    <path d="M246.2,634.3 L246.2,634.3 L231.7,675.0 L314.5,700.7 L326.4,662.0 L327.2,659.5 L246.2,634.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200788"/>
+    <path d="M262.8,584.2 L262.8,584.2 L257.6,603.4 L253.2,616.4 L246.2,634.3 L327.2,659.5 L339.1,620.9 L345.1,601.5 L262.8,584.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200789"/>
+    <path d="M275.6,537.2 L275.6,537.2 L262.8,584.2 L345.1,601.6 L344.8,536.9 L275.6,537.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200790"/>
+    <path d="M640.0,838.7 L640.0,838.8 L640.4,925.9 L695.2,925.6 L704.1,925.6 L703.7,838.5 L667.6,838.6 L640.0,838.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200756"/>
+    <path d="M585.9,839.0 L586.3,926.1 L640.4,925.8 L640.0,838.7 L617.2,838.8 L585.9,839.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200757"/>
+    <path d="M522.1,839.3 L522.5,926.4 L586.3,926.1 L585.9,839.0 L566.8,839.1 L522.1,839.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200758"/>
+    <path d="M458.4,839.6 L458.4,839.6 L458.8,926.7 L522.5,926.4 L522.1,839.3 L516.4,839.3 L472.4,839.5 L458.4,839.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200759"/>
+    <path d="M148.9,541.6 L148.9,541.6 L136.7,570.6 L218.5,597.4 L219.8,593.1 L235.2,536.4 L210.7,534.3 L186.3,531.0 L161.9,526.5 L148.9,541.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200742"/>
+    <path d="M216.9,601.5 L218.5,597.4 L136.7,570.6 L119.5,616.3 L200.5,644.9 L216.9,601.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200743"/>
+    <path d="M119.5,616.3 L119.5,616.3 L111.0,641.1 L103.3,666.4 L185.4,691.8 L192.6,668.1 L200.5,644.9 L119.5,616.3 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200744"/>
+    <path d="M103.3,666.4 L103.3,666.4 L95.7,693.3 L88.9,720.6 L172.4,740.6 L178.5,716.0 L185.4,691.8 L103.3,666.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200745"/>
+    <path d="M88.9,720.6 L82.7,747.8 L77.4,775.4 L161.9,790.9 L166.7,765.6 L172.4,740.6 L88.9,720.6 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200746"/>
+    <path d="M70.2,820.6 L155.6,829.9 L155.8,828.1 L161.9,790.9 L77.4,775.4 L70.2,820.6 Z M77.4,775.4 L77.4,775.4 L77.4,775.4 L77.4,775.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200747"/>
+    <path d="M170.0,872.5 L165.9,867.9 L162.4,862.7 L159.6,856.8 L157.4,850.5 L156.1,843.7 L155.4,836.8 L155.6,829.9 L70.2,820.6 L66.1,854.5 L63.1,888.7 L61.2,923.0 L170.0,872.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200748"/>
+    <path d="M61.2,923.0 L188.4,980.8 L224.3,901.5 L186.6,884.3 L177.9,879.3 L170.0,872.4 L61.2,923.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200749"/>
+    <path d="M224.3,901.5 L188.4,980.8 L245.7,1006.9 L274.3,1017.9 L309.3,940.1 L224.3,901.5 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200750"/>
+    <path d="M319.5,944.8 L319.5,944.8 L284.8,1021.9 L310.7,1031.8 L325.5,1039.7 L339.6,1049.6 L349.3,1054.0 L386.8,1053.8 L386.3,964.3 L364.5,960.3 L343.0,954.2 L322.0,945.9 L319.5,944.8 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200751"/>
+    <path d="M417.0,966.2 L401.6,965.8 L386.3,964.3 L386.8,1053.8 L479.1,1053.3 L478.7,966.0 L417.0,966.2 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200752"/>
+    <path d="M478.7,966.0 L479.1,1053.3 L541.7,1053.0 L541.3,965.7 L478.7,966.0 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200753"/>
+    <path d="M541.3,965.7 L541.7,1053.0 L604.2,1052.6 L603.8,965.4 L541.3,965.7 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200754"/>
+    <path d="M603.8,965.4 L603.8,965.4 L604.2,1052.7 L695.7,1052.2 L695.3,965.0 L603.8,965.4 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200755"/>
+    <path d="M400.5,839.8 L400.5,839.8 L379.7,907.1 L379.4,909.6 L379.4,912.1 L379.8,914.6 L380.5,916.9 L381.4,919.1 L382.6,921.0 L384.1,922.6 L385.7,923.9 L387.5,924.7 L389.4,925.2 L391.3,925.2 L404.0,926.5 L416.8,926.9 L458.8,926.7 L458.4,839.6 L400.5,839.8 Z" fill="#fafafa" stroke="#7a7a7a" stroke-width="0.5" data-pid="657200760"/>
+  </g>
+  <g id="streetnames">
+    <text x="1000.0" y="511.2" class="streetname" transform="rotate(0 1000.0 511.2)">W MITCHELL DR</text>
+    <text x="211.3" y="682.8" class="streetname" transform="rotate(-74 211.3 682.8)">N PHEASANT RUN LN</text>
+    <text x="729.6" y="183.0" class="streetname" transform="rotate(90 729.6 183.0)">N 3490 W</text>
+    <text x="1477.3" y="346.6" class="streetname" transform="rotate(78 1477.3 346.6)">N ADA LOOP</text>
+    <text x="554.1" y="374.8" class="streetname" transform="rotate(90 554.1 374.8)">N 3540 W</text>
+    <text x="1000.0" y="944.4" class="streetname" transform="rotate(0 1000.0 944.4)">W 750 N</text>
+    <text x="1000.0" y="400.6" class="streetname" transform="rotate(0 1000.0 400.6)">W 850 N</text>
+    <text x="641.7" y="176.0" class="streetname" transform="rotate(-1 641.7 176.0)">W 900 N</text>
+    <text x="1745.2" y="240.7" class="streetname" transform="rotate(73 1745.2 240.7)">N PEARL DR</text>
+    <text x="1126.3" y="614.7" class="streetname" transform="rotate(90 1126.3 614.7)">N VERMILLION DR</text>
+    <text x="1570.9" y="177.5" class="streetname" transform="rotate(-6 1570.9 177.5)">W ADA LOOP</text>
+    <text x="992.3" y="1074.0" class="streetname" transform="rotate(-90 992.3 1074.0)">N SUGAR BEET DR</text>
+    <text x="1000.0" y="730.5" class="streetname" transform="rotate(0 1000.0 730.5)">W 800 N</text>
+    <text x="432.9" y="623.9" class="streetname" transform="rotate(90 432.9 623.9)">N SIERRA SPRING WAY</text>
+    <text x="1118.2" y="455.9" class="streetname" transform="rotate(89 1118.2 455.9)">N 3390 W</text>
+  </g>
+  <g id="lotnums">
+    <text x="674.2" y="452.5" class="lotnum" text-anchor="middle" dominant-baseline="central">833</text>
+    <text x="674.1" y="430.0" class="lotnum" text-anchor="middle" dominant-baseline="central">839</text>
+    <text x="674.0" y="407.5" class="lotnum" text-anchor="middle" dominant-baseline="central">845</text>
+    <text x="673.9" y="385.0" class="lotnum" text-anchor="middle" dominant-baseline="central">851</text>
+    <text x="673.8" y="362.5" class="lotnum" text-anchor="middle" dominant-baseline="central">857</text>
+    <text x="673.7" y="330.2" class="lotnum" text-anchor="middle" dominant-baseline="central">863</text>
+    <text x="673.6" y="307.7" class="lotnum" text-anchor="middle" dominant-baseline="central">869</text>
+    <text x="673.5" y="285.2" class="lotnum" text-anchor="middle" dominant-baseline="central">875</text>
+    <text x="673.4" y="262.7" class="lotnum" text-anchor="middle" dominant-baseline="central">881</text>
+    <text x="673.2" y="240.2" class="lotnum" text-anchor="middle" dominant-baseline="central">887</text>
+    <text x="673.1" y="217.7" class="lotnum" text-anchor="middle" dominant-baseline="central">893</text>
+    <text x="611.5" y="218.0" class="lotnum" text-anchor="middle" dominant-baseline="central">892</text>
+    <text x="611.6" y="240.5" class="lotnum" text-anchor="middle" dominant-baseline="central">886</text>
+    <text x="611.7" y="263.0" class="lotnum" text-anchor="middle" dominant-baseline="central">880</text>
+    <text x="611.8" y="285.5" class="lotnum" text-anchor="middle" dominant-baseline="central">874</text>
+    <text x="611.9" y="308.0" class="lotnum" text-anchor="middle" dominant-baseline="central">868</text>
+    <text x="612.0" y="330.5" class="lotnum" text-anchor="middle" dominant-baseline="central">862</text>
+    <text x="612.2" y="362.8" class="lotnum" text-anchor="middle" dominant-baseline="central">856</text>
+    <text x="612.3" y="385.3" class="lotnum" text-anchor="middle" dominant-baseline="central">850</text>
+    <text x="612.4" y="407.8" class="lotnum" text-anchor="middle" dominant-baseline="central">844</text>
+    <text x="612.5" y="430.3" class="lotnum" text-anchor="middle" dominant-baseline="central">838</text>
+    <text x="612.6" y="452.8" class="lotnum" text-anchor="middle" dominant-baseline="central">832</text>
+    <text x="496.8" y="453.3" class="lotnum" text-anchor="middle" dominant-baseline="central">831</text>
+    <text x="496.7" y="430.8" class="lotnum" text-anchor="middle" dominant-baseline="central">837</text>
+    <text x="496.6" y="408.3" class="lotnum" text-anchor="middle" dominant-baseline="central">843</text>
+    <text x="496.5" y="385.8" class="lotnum" text-anchor="middle" dominant-baseline="central">849</text>
+    <text x="496.4" y="363.3" class="lotnum" text-anchor="middle" dominant-baseline="central">855</text>
+    <text x="496.3" y="331.0" class="lotnum" text-anchor="middle" dominant-baseline="central">861</text>
+    <text x="496.2" y="308.5" class="lotnum" text-anchor="middle" dominant-baseline="central">867</text>
+    <text x="496.1" y="286.0" class="lotnum" text-anchor="middle" dominant-baseline="central">873</text>
+    <text x="496.0" y="263.5" class="lotnum" text-anchor="middle" dominant-baseline="central">879</text>
+    <text x="495.9" y="241.0" class="lotnum" text-anchor="middle" dominant-baseline="central">885</text>
+    <text x="418.5" y="217.7" class="lotnum" text-anchor="middle" dominant-baseline="central">894</text>
+    <text x="414.9" y="241.6" class="lotnum" text-anchor="middle" dominant-baseline="central">888</text>
+    <text x="408.9" y="263.3" class="lotnum" text-anchor="middle" dominant-baseline="central">882</text>
+    <text x="402.9" y="285.0" class="lotnum" text-anchor="middle" dominant-baseline="central">876</text>
+    <text x="396.9" y="306.7" class="lotnum" text-anchor="middle" dominant-baseline="central">870</text>
+    <text x="388.2" y="340.3" class="lotnum" text-anchor="middle" dominant-baseline="central">864</text>
+    <text x="380.4" y="361.4" class="lotnum" text-anchor="middle" dominant-baseline="central">858</text>
+    <text x="372.6" y="382.5" class="lotnum" text-anchor="middle" dominant-baseline="central">852</text>
+    <text x="364.7" y="403.6" class="lotnum" text-anchor="middle" dominant-baseline="central">846</text>
+    <text x="356.9" y="424.6" class="lotnum" text-anchor="middle" dominant-baseline="central">840</text>
+    <text x="349.1" y="445.7" class="lotnum" text-anchor="middle" dominant-baseline="central">834</text>
+    <text x="236.7" y="451.0" class="lotnum" text-anchor="middle" dominant-baseline="central">824</text>
+    <text x="244.2" y="433.8" class="lotnum" text-anchor="middle" dominant-baseline="central">830</text>
+    <text x="251.7" y="416.7" class="lotnum" text-anchor="middle" dominant-baseline="central">836</text>
+    <text x="259.2" y="399.5" class="lotnum" text-anchor="middle" dominant-baseline="central">842</text>
+    <text x="272.8" y="363.3" class="lotnum" text-anchor="middle" dominant-baseline="central">848</text>
+    <text x="279.1" y="345.7" class="lotnum" text-anchor="middle" dominant-baseline="central">854</text>
+    <text x="285.3" y="328.0" class="lotnum" text-anchor="middle" dominant-baseline="central">860</text>
+    <text x="291.6" y="310.3" class="lotnum" text-anchor="middle" dominant-baseline="central">866</text>
+    <text x="300.0" y="282.6" class="lotnum" text-anchor="middle" dominant-baseline="central">872</text>
+    <text x="304.8" y="264.5" class="lotnum" text-anchor="middle" dominant-baseline="central">878</text>
+    <text x="309.6" y="246.4" class="lotnum" text-anchor="middle" dominant-baseline="central">884</text>
+    <text x="314.3" y="228.3" class="lotnum" text-anchor="middle" dominant-baseline="central">890</text>
+    <text x="319.1" y="210.2" class="lotnum" text-anchor="middle" dominant-baseline="central">896</text>
+    <text x="327.2" y="172.6" class="lotnum" text-anchor="middle" dominant-baseline="central">902</text>
+    <text x="330.4" y="154.1" class="lotnum" text-anchor="middle" dominant-baseline="central">908</text>
+    <text x="333.5" y="135.6" class="lotnum" text-anchor="middle" dominant-baseline="central">914</text>
+    <text x="336.7" y="117.2" class="lotnum" text-anchor="middle" dominant-baseline="central">920</text>
+    <text x="339.8" y="98.7" class="lotnum" text-anchor="middle" dominant-baseline="central">926</text>
+    <text x="430.6" y="108.6" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 430.6 108.6)">3572</text>
+    <text x="453.0" y="108.5" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 453.0 108.5)">3566</text>
+    <text x="475.5" y="108.4" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 475.5 108.4)">3560</text>
+    <text x="497.9" y="108.3" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 497.9 108.3)">3554</text>
+    <text x="520.3" y="108.2" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 520.3 108.2)">3548</text>
+    <text x="542.7" y="108.1" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 542.7 108.1)">3542</text>
+    <text x="574.8" y="108.0" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 574.8 108.0)">3536</text>
+    <text x="597.2" y="107.9" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 597.2 107.9)">3530</text>
+    <text x="619.6" y="107.8" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 619.6 107.8)">3524</text>
+    <text x="642.0" y="107.7" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 642.0 107.7)">3518</text>
+    <text x="664.4" y="107.6" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 664.4 107.6)">3512</text>
+    <text x="686.8" y="107.5" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 686.8 107.5)">3506</text>
+    <text x="790.9" y="162.8" class="lotnum" text-anchor="middle" dominant-baseline="central">910</text>
+    <text x="791.0" y="181.6" class="lotnum" text-anchor="middle" dominant-baseline="central">904</text>
+    <text x="791.1" y="200.3" class="lotnum" text-anchor="middle" dominant-baseline="central">894</text>
+    <text x="791.2" y="219.1" class="lotnum" text-anchor="middle" dominant-baseline="central">888</text>
+    <text x="791.3" y="237.8" class="lotnum" text-anchor="middle" dominant-baseline="central">882</text>
+    <text x="791.4" y="256.5" class="lotnum" text-anchor="middle" dominant-baseline="central">876</text>
+    <text x="779.6" y="338.2" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 779.6 338.2)">3484</text>
+    <text x="798.2" y="338.1" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 798.2 338.1)">3478</text>
+    <text x="816.9" y="338.0" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 816.9 338.0)">3472</text>
+    <text x="835.6" y="338.0" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 835.6 338.0)">3466</text>
+    <text x="854.2" y="337.9" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 854.2 337.9)">3460</text>
+    <text x="882.7" y="337.7" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 882.7 337.7)">3454</text>
+    <text x="901.4" y="337.6" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 901.4 337.6)">3448</text>
+    <text x="920.1" y="337.5" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 920.1 337.5)">3442</text>
+    <text x="938.7" y="337.5" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 938.7 337.5)">3436</text>
+    <text x="957.4" y="337.4" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 957.4 337.4)">3430</text>
+    <text x="985.9" y="337.2" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 985.9 337.2)">3420</text>
+    <text x="1004.6" y="337.1" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 1004.6 337.1)">3414</text>
+    <text x="1023.3" y="337.1" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 1023.3 337.1)">3408</text>
+    <text x="1041.9" y="337.0" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 1041.9 337.0)">3402</text>
+    <text x="1060.6" y="336.9" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 1060.6 336.9)">3396</text>
+    <text x="1068.2" y="434.4" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 1068.2 434.4)">3392</text>
+    <text x="1049.5" y="434.5" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 1049.5 434.5)">3398</text>
+    <text x="1030.8" y="434.6" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 1030.8 434.6)">3404</text>
+    <text x="1002.8" y="434.7" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 1002.8 434.7)">3416</text>
+    <text x="984.1" y="434.8" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 984.1 434.8)">3422</text>
+    <text x="965.5" y="434.9" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 965.5 434.9)">3428</text>
+    <text x="946.8" y="434.9" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 946.8 434.9)">3434</text>
+    <text x="918.3" y="435.1" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 918.3 435.1)">3440</text>
+    <text x="899.6" y="435.2" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 899.6 435.2)">3446</text>
+    <text x="880.9" y="435.2" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 880.9 435.2)">3452</text>
+    <text x="862.3" y="435.3" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 862.3 435.3)">3458</text>
+    <text x="843.6" y="435.4" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 843.6 435.4)">3464</text>
+    <text x="815.6" y="435.5" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 815.6 435.5)">3474</text>
+    <text x="796.9" y="435.6" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 796.9 435.6)">3480</text>
+    <text x="778.2" y="435.7" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 778.2 435.7)">3486</text>
+    <text x="1760.6" y="107.4" class="lotnum" text-anchor="middle" dominant-baseline="central">908</text>
+    <text x="1666.7" y="137.9" class="lotnum" text-anchor="middle" dominant-baseline="central">3258</text>
+    <text x="1525.1" y="115.1" class="lotnum" text-anchor="middle" dominant-baseline="central">3280</text>
+    <text x="1410.1" y="149.6" class="lotnum" text-anchor="middle" dominant-baseline="central">3302</text>
+    <text x="1345.2" y="160.2" class="lotnum" text-anchor="middle" dominant-baseline="central">3324</text>
+    <text x="1382.8" y="270.3" class="lotnum" text-anchor="middle" dominant-baseline="central">879</text>
+    <text x="1365.1" y="373.1" class="lotnum" text-anchor="middle" dominant-baseline="central">865</text>
+    <text x="1524.4" y="449.4" class="lotnum" text-anchor="middle" dominant-baseline="central">856</text>
+    <text x="1551.7" y="353.3" class="lotnum" text-anchor="middle" dominant-baseline="central">870</text>
+    <text x="1479.1" y="231.8" class="lotnum" text-anchor="middle" dominant-baseline="central">3283</text>
+    <text x="1592.4" y="243.8" class="lotnum" text-anchor="middle" dominant-baseline="central">3261</text>
+    <text x="1699.2" y="220.3" class="lotnum" text-anchor="middle" dominant-baseline="central">3239</text>
+    <text x="1675.9" y="324.4" class="lotnum" text-anchor="middle" dominant-baseline="central">865</text>
+    <text x="1656.7" y="443.0" class="lotnum" text-anchor="middle" dominant-baseline="central">851</text>
+    <text x="1782.3" y="437.5" class="lotnum" text-anchor="middle" dominant-baseline="central">852</text>
+    <text x="1824.0" y="347.3" class="lotnum" text-anchor="middle" dominant-baseline="central">866</text>
+    <text x="1808.2" y="267.3" class="lotnum" text-anchor="middle" dominant-baseline="central">880</text>
+    <text x="1795.4" y="194.5" class="lotnum" text-anchor="middle" dominant-baseline="central">894</text>
+    <text x="1072.7" y="569.0" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 1072.7 569.0)">3375</text>
+    <text x="1095.3" y="683.1" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 1095.3 683.1)">3378</text>
+    <text x="1019.0" y="657.5" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 1019.0 657.5)">3394</text>
+    <text x="954.9" y="657.8" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 954.9 657.8)">3410</text>
+    <text x="902.9" y="658.1" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 902.9 658.1)">3426</text>
+    <text x="849.7" y="658.3" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 849.7 658.3)">3442</text>
+    <text x="795.5" y="658.6" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 795.5 658.6)">3458</text>
+    <text x="741.4" y="658.8" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 741.4 658.8)">3476</text>
+    <text x="742.9" y="794.7" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 742.9 794.7)">3479</text>
+    <text x="788.4" y="785.8" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 788.4 785.8)">3465</text>
+    <text x="837.5" y="794.3" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 837.5 794.3)">3451</text>
+    <text x="890.2" y="794.1" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 890.2 794.1)">3437</text>
+    <text x="942.8" y="793.8" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 942.8 793.8)">3423</text>
+    <text x="990.8" y="784.9" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 990.8 784.9)">3405</text>
+    <text x="1058.6" y="778.8" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 1058.6 778.8)">3391</text>
+    <text x="1160.0" y="899.6" class="lotnum" text-anchor="middle" dominant-baseline="central">3366</text>
+    <text x="1065.1" y="865.9" class="lotnum" text-anchor="middle" dominant-baseline="central">3384</text>
+    <text x="1117.3" y="771.7" class="lotnum" text-anchor="middle" dominant-baseline="central">3377</text>
+    <text x="981.9" y="866.2" class="lotnum" text-anchor="middle" dominant-baseline="central">3402</text>
+    <text x="920.4" y="866.5" class="lotnum" text-anchor="middle" dominant-baseline="central">3420</text>
+    <text x="858.9" y="866.8" class="lotnum" text-anchor="middle" dominant-baseline="central">3438</text>
+    <text x="793.3" y="862.9" class="lotnum" text-anchor="middle" dominant-baseline="central">3456</text>
+    <text x="727.5" y="867.4" class="lotnum" text-anchor="middle" dominant-baseline="central">3474</text>
+    <text x="720.5" y="999.7" class="lotnum" text-anchor="middle" dominant-baseline="central">3489</text>
+    <text x="778.9" y="993.6" class="lotnum" text-anchor="middle" dominant-baseline="central">3471</text>
+    <text x="845.6" y="999.1" class="lotnum" text-anchor="middle" dominant-baseline="central">3453</text>
+    <text x="946.4" y="978.7" class="lotnum" text-anchor="middle" dominant-baseline="central">3435</text>
+    <text x="1026.4" y="980.2" class="lotnum" text-anchor="middle" dominant-baseline="central">3393</text>
+    <text x="1150.0" y="980.6" class="lotnum" text-anchor="middle" dominant-baseline="central">3375</text>
+    <text x="1238.8" y="967.1" class="lotnum" text-anchor="middle" dominant-baseline="central">3357</text>
+    <text x="1208.3" y="858.7" class="lotnum" text-anchor="middle" dominant-baseline="central">752</text>
+    <text x="1221.8" y="802.5" class="lotnum" text-anchor="middle" dominant-baseline="central">768</text>
+    <text x="1206.0" y="735.4" class="lotnum" text-anchor="middle" dominant-baseline="central">784</text>
+    <text x="1168.3" y="665.8" class="lotnum" text-anchor="middle" dominant-baseline="central">802</text>
+    <text x="1166.6" y="566.8" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 1166.6 566.8)">816</text>
+    <text x="741.0" y="570.5" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 741.0 570.5)">3471</text>
+    <text x="795.1" y="570.2" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 795.1 570.2)">3455</text>
+    <text x="849.3" y="570.0" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 849.3 570.0)">3439</text>
+    <text x="902.5" y="569.7" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 902.5 569.7)">3423</text>
+    <text x="954.5" y="569.5" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 954.5 569.5)">3407</text>
+    <text x="1018.6" y="569.2" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 1018.6 569.2)">3391</text>
+    <text x="436.5" y="772.9" class="lotnum" text-anchor="middle" dominant-baseline="central">3563</text>
+    <text x="489.8" y="787.2" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 489.8 787.2)">3549</text>
+    <text x="534.0" y="795.7" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 534.0 795.7)">3535</text>
+    <text x="586.6" y="795.4" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 586.6 795.4)">3521</text>
+    <text x="637.6" y="795.2" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 637.6 795.2)">3507</text>
+    <text x="690.3" y="795.0" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 690.3 795.0)">3493</text>
+    <text x="692.3" y="667.9" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 692.3 667.9)">3490</text>
+    <text x="633.1" y="659.3" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 633.1 659.3)">3506</text>
+    <text x="578.9" y="659.5" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 578.9 659.5)">3522</text>
+    <text x="526.0" y="659.8" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 526.0 659.8)">3538</text>
+    <text x="455.9" y="687.9" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 455.9 687.9)">3554</text>
+    <text x="686.8" y="570.7" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 686.8 570.7)">3487</text>
+    <text x="632.7" y="571.0" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 632.7 571.0)">3503</text>
+    <text x="578.5" y="571.2" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 578.5 571.2)">3519</text>
+    <text x="525.6" y="571.4" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 525.6 571.4)">3535</text>
+    <text x="473.9" y="571.7" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 473.9 571.7)">3551</text>
+    <text x="363.8" y="572.0" class="lotnum" text-anchor="middle" dominant-baseline="central">813</text>
+    <text x="380.8" y="653.0" class="lotnum" text-anchor="middle" dominant-baseline="central">799</text>
+    <text x="346.9" y="690.5" class="lotnum" text-anchor="middle" dominant-baseline="central">791</text>
+    <text x="334.3" y="731.5" class="lotnum" text-anchor="middle" dominant-baseline="central">783</text>
+    <text x="321.7" y="772.4" class="lotnum" text-anchor="middle" dominant-baseline="central">775</text>
+    <text x="306.0" y="809.6" class="lotnum" text-anchor="middle" dominant-baseline="central">767</text>
+    <text x="321.8" y="885.6" class="lotnum" text-anchor="middle" dominant-baseline="central">759</text>
+    <text x="211.9" y="833.4" class="lotnum" text-anchor="middle" dominant-baseline="central">780</text>
+    <text x="240.7" y="777.9" class="lotnum" text-anchor="middle" dominant-baseline="central">786</text>
+    <text x="257.0" y="741.2" class="lotnum" text-anchor="middle" dominant-baseline="central">792</text>
+    <text x="268.9" y="701.4" class="lotnum" text-anchor="middle" dominant-baseline="central">798</text>
+    <text x="276.9" y="657.2" class="lotnum" text-anchor="middle" dominant-baseline="central">806</text>
+    <text x="284.1" y="609.8" class="lotnum" text-anchor="middle" dominant-baseline="central">812</text>
+    <text x="296.6" y="555.7" class="lotnum" text-anchor="middle" dominant-baseline="central">818</text>
+    <text x="666.4" y="871.3" class="lotnum" text-anchor="middle" dominant-baseline="central">3492</text>
+    <text x="609.3" y="867.9" class="lotnum" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 609.3 867.9)">3510</text>
+    <text x="551.0" y="868.2" class="lotnum" text-anchor="middle" dominant-baseline="central">3528</text>
+    <text x="483.5" y="861.2" class="lotnum" text-anchor="middle" dominant-baseline="central">3546</text>
+    <text x="181.6" y="551.4" class="lotnum" text-anchor="middle" dominant-baseline="central">819</text>
+    <text x="184.8" y="605.4" class="lotnum" text-anchor="middle" dominant-baseline="central">811</text>
+    <text x="143.9" y="645.1" class="lotnum" text-anchor="middle" dominant-baseline="central">803</text>
+    <text x="128.9" y="695.2" class="lotnum" text-anchor="middle" dominant-baseline="central">795</text>
+    <text x="119.8" y="751.7" class="lotnum" text-anchor="middle" dominant-baseline="central">787</text>
+    <text x="115.2" y="810.9" class="lotnum" text-anchor="middle" dominant-baseline="central">779</text>
+    <text x="131.8" y="860.0" class="lotnum" text-anchor="middle" dominant-baseline="central">771</text>
+    <text x="152.8" y="909.2" class="lotnum" text-anchor="middle" dominant-baseline="central">3615</text>
+    <text x="244.4" y="958.1" class="lotnum" text-anchor="middle" dominant-baseline="central">3597</text>
+    <text x="336.2" y="993.1" class="lotnum" text-anchor="middle" dominant-baseline="central">3579</text>
+    <text x="423.8" y="990.8" class="lotnum" text-anchor="middle" dominant-baseline="central">3561</text>
+    <text x="503.9" y="1000.8" class="lotnum" text-anchor="middle" dominant-baseline="central">3543</text>
+    <text x="566.5" y="1000.5" class="lotnum" text-anchor="middle" dominant-baseline="central">3525</text>
+    <text x="634.5" y="994.3" class="lotnum" text-anchor="middle" dominant-baseline="central">3507</text>
+    <text x="396.9" y="903.2" class="lotnum" text-anchor="middle" dominant-baseline="central">3564</text>
+  </g>
+  <g id="map-title">
+    <text x="1940" y="925" class="map-title-line1">Cold Spring Ranch</text>
+    <text x="1940" y="990" class="map-title-line2">4TH WARD</text>
+  </g>
+</svg>

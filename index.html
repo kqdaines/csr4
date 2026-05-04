@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CSR 4th Ward — Family Map</title>
+<style>
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f0f0f0; }
+  #toolbar {
+    position: fixed; top: 0; left: 0; right: 0;
+    background: #222; color: #fff; padding: 8px 12px;
+    display: flex; gap: 8px; align-items: center; z-index: 10;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+  }
+  #toolbar strong { margin-right: 8px; }
+  #toolbar button {
+    background: #444; color: #fff; border: 1px solid #666;
+    padding: 4px 10px; border-radius: 3px; cursor: pointer; font-size: 13px;
+  }
+  #toolbar button:hover { background: #555; }
+  #toolbar label { font-size: 13px; display: flex; align-items: center; gap: 4px; cursor: pointer; }
+  #toolbar input[type=range] { width: 80px; }
+  .hint { color: #aaa; font-size: 12px; margin-left: auto; }
+  #stage { padding: 56px 12px 12px; display: flex; justify-content: center; }
+  svg {
+    background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    cursor: crosshair; max-width: 100%; height: auto;
+  }
+  .label {
+    font-family: system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    cursor: move;
+    user-select: none;
+    paint-order: stroke;
+    stroke: #fff;
+    stroke-width: 3px;
+    stroke-linejoin: round;
+  }
+  .label.dragging { opacity: 0.6; }
+  .color-picker { display: inline-flex; gap: 4px; }
+  .color-swatch {
+    width: 16px; height: 16px; border-radius: 50%;
+    border: 2px solid #444; cursor: pointer;
+  }
+  .color-swatch.active { border-color: #fff; box-shadow: 0 0 0 1px #888; }
+  @media print {
+    #toolbar { display: none; }
+    #stage { padding: 0; }
+    svg { box-shadow: none; max-width: 100%; }
+    body { background: #fff; }
+  }
+  @page { size: landscape; margin: 0.25in; }
+</style>
+</head>
+<body>
+<div id="toolbar">
+  <strong>CSR 4th Ward — Family Map</strong>
+  <button id="export">Export JSON</button>
+  <button id="import">Import JSON</button>
+  <input type="file" id="fileinput" accept=".json" style="display:none">
+  <button onclick="window.print()">Print</button>
+  <button id="clear">Clear All</button>
+  <label><input type="checkbox" id="vertical"> Vertical</label>
+  <label>Size <input type="range" id="size" min="8" max="32" value="14"></label>
+  <span class="color-picker" id="colorPicker" aria-label="New-label color"></span>
+  <span class="hint">Click to add • Drag to move • Dbl-click edit • Shift-click delete • R = rotate, T = color</span>
+</div>
+<div id="stage">
+  <svg id="map" viewBox="0 0 2000 1125" width="2000" height="1125" xmlns="http://www.w3.org/2000/svg">
+    <image href="csr4-base.svg" width="2000" height="1125"></image>
+    <g id="labels"></g>
+  </svg>
+</div>
+<script>
+const STORAGE_KEY = 'csr4-labels-v1';
+const SIZE_KEY = 'csr4-size-v1';
+const VERT_KEY = 'csr4-vertical-v1';
+const COLOR_KEY = 'csr4-color-v1';
+const COLORS = ['#c00000', '#0a7d23', '#d97706', '#1d4ed8']; // red, green, orange, blue
+const svg = document.getElementById('map');
+const labelsGroup = document.getElementById('labels');
+const sizeInput = document.getElementById('size');
+const verticalInput = document.getElementById('vertical');
+const colorPicker = document.getElementById('colorPicker');
+
+let labels = [];
+try {
+  const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+  if (Array.isArray(stored)) labels = stored.filter(l => l && typeof l.x === 'number' && typeof l.y === 'number');
+} catch (e) {}
+let fontSize = +(localStorage.getItem(SIZE_KEY) || 14);
+sizeInput.value = fontSize;
+let verticalDefault = localStorage.getItem(VERT_KEY) === '1';
+verticalInput.checked = verticalDefault;
+let currentColor = +(localStorage.getItem(COLOR_KEY) || 0);
+if (!(currentColor >= 0 && currentColor < COLORS.length)) currentColor = 0;
+let hoveredIdx = null;
+
+function buildColorPicker() {
+  colorPicker.innerHTML = '';
+  COLORS.forEach((c, i) => {
+    const sw = document.createElement('span');
+    sw.className = 'color-swatch' + (i === currentColor ? ' active' : '');
+    sw.style.background = c;
+    sw.title = 'Color ' + (i + 1);
+    sw.addEventListener('click', () => {
+      currentColor = i;
+      localStorage.setItem(COLOR_KEY, i);
+      buildColorPicker();
+    });
+    colorPicker.appendChild(sw);
+  });
+}
+buildColorPicker();
+
+function save() { localStorage.setItem(STORAGE_KEY, JSON.stringify(labels)); }
+
+function svgPoint(evt) {
+  const pt = svg.createSVGPoint();
+  pt.x = evt.clientX;
+  pt.y = evt.clientY;
+  return pt.matrixTransform(svg.getScreenCTM().inverse());
+}
+
+function render() {
+  labelsGroup.innerHTML = '';
+  labels.forEach((l, i) => {
+    const t = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    t.setAttribute('x', l.x);
+    t.setAttribute('y', l.y);
+    t.setAttribute('class', 'label');
+    t.setAttribute('text-anchor', 'middle');
+    t.setAttribute('dominant-baseline', 'central');
+    t.setAttribute('font-size', fontSize);
+    const colorIdx = (typeof l.c === 'number' && l.c >= 0 && l.c < COLORS.length) ? l.c : 0;
+    t.setAttribute('fill', COLORS[colorIdx]);
+    if (l.r) t.setAttribute('transform', `rotate(${l.r} ${l.x} ${l.y})`);
+    t.dataset.idx = i;
+    t.textContent = l.text;
+    labelsGroup.appendChild(t);
+  });
+}
+
+const drag = { idx: null, offX: 0, offY: 0, moved: false, justDragged: false };
+
+svg.addEventListener('mousedown', (e) => {
+  if (!e.target.classList || !e.target.classList.contains('label')) return;
+  const idx = +e.target.dataset.idx;
+  if (e.shiftKey) {
+    if (confirm(`Delete "${labels[idx].text}"?`)) {
+      labels.splice(idx, 1);
+      save(); render();
+    }
+    e.preventDefault();
+    return;
+  }
+  const p = svgPoint(e);
+  drag.idx = idx;
+  drag.offX = p.x - labels[idx].x;
+  drag.offY = p.y - labels[idx].y;
+  drag.moved = false;
+  e.target.classList.add('dragging');
+  e.preventDefault();
+});
+
+// Track hovered label for the "R" rotate hotkey
+svg.addEventListener('mouseover', (e) => {
+  if (e.target && e.target.classList && e.target.classList.contains('label')) {
+    hoveredIdx = +e.target.dataset.idx;
+  }
+});
+svg.addEventListener('mouseout', (e) => {
+  if (e.target && e.target.classList && e.target.classList.contains('label')) {
+    hoveredIdx = null;
+  }
+});
+window.addEventListener('keydown', (e) => {
+  if (hoveredIdx === null || !labels[hoveredIdx]) return;
+  if (e.key === 'r' || e.key === 'R') {
+    labels[hoveredIdx].r = labels[hoveredIdx].r ? 0 : 90;
+    save(); render();
+  } else if (e.key === 't' || e.key === 'T') {
+    const cur = (typeof labels[hoveredIdx].c === 'number') ? labels[hoveredIdx].c : 0;
+    labels[hoveredIdx].c = (cur + 1) % COLORS.length;
+    save(); render();
+  }
+});
+
+window.addEventListener('mousemove', (e) => {
+  if (drag.idx === null) return;
+  const p = svgPoint(e);
+  labels[drag.idx].x = Math.round(p.x - drag.offX);
+  labels[drag.idx].y = Math.round(p.y - drag.offY);
+  drag.moved = true;
+  render();
+});
+
+window.addEventListener('mouseup', () => {
+  if (drag.idx === null) return;
+  if (drag.moved) { save(); drag.justDragged = true; }
+  drag.idx = null;
+});
+
+svg.addEventListener('click', (e) => {
+  if (drag.justDragged) { drag.justDragged = false; return; }
+  if (e.target && e.target.classList && e.target.classList.contains('label')) return;
+  const p = svgPoint(e);
+  const text = prompt('Family name:');
+  if (!text) return;
+  const entry = { x: Math.round(p.x), y: Math.round(p.y), text: text.trim() };
+  if (verticalDefault) entry.r = 90;
+  if (currentColor) entry.c = currentColor;
+  labels.push(entry);
+  save(); render();
+});
+
+verticalInput.addEventListener('change', () => {
+  verticalDefault = verticalInput.checked;
+  localStorage.setItem(VERT_KEY, verticalDefault ? '1' : '0');
+});
+
+svg.addEventListener('dblclick', (e) => {
+  if (!e.target.classList.contains('label')) return;
+  const idx = +e.target.dataset.idx;
+  const text = prompt('Family name (empty to delete):', labels[idx].text);
+  if (text === null) return;
+  if (text.trim() === '') labels.splice(idx, 1);
+  else labels[idx].text = text.trim();
+  save(); render();
+});
+
+sizeInput.addEventListener('input', () => {
+  fontSize = +sizeInput.value;
+  localStorage.setItem(SIZE_KEY, fontSize);
+  render();
+});
+
+document.getElementById('export').onclick = () => {
+  const blob = new Blob([JSON.stringify(labels, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'csr4-families.json';
+  a.click();
+  URL.revokeObjectURL(a.href);
+};
+
+document.getElementById('import').onclick = () => document.getElementById('fileinput').click();
+document.getElementById('fileinput').onchange = (e) => {
+  const f = e.target.files[0];
+  if (!f) return;
+  const r = new FileReader();
+  r.onload = () => {
+    try {
+      const parsed = JSON.parse(r.result);
+      if (!Array.isArray(parsed)) throw new Error('not an array');
+      labels = parsed;
+      save(); render();
+    } catch (err) {
+      alert('Invalid JSON: ' + err.message);
+    }
+  };
+  r.readAsText(f);
+  e.target.value = '';
+};
+
+document.getElementById('clear').onclick = () => {
+  if (confirm('Clear all family labels? (Export first if you want a backup.)')) {
+    labels = []; save(); render();
+  }
+};
+
+render();
+</script>
+</body>
+</html>
